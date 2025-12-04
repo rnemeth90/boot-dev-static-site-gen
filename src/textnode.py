@@ -3,6 +3,7 @@ from leafnode import LeafNode
 
 class TextType(Enum):
     PLAIN_TEXT = "plain_text"
+    TEXT = "text"
     BOLD_TEXT = "bold_text"
     ITALIC_TEXT = "italic_text"
     CODE_TEXT = "code_text"
